@@ -35,6 +35,7 @@ collections:
             fields:
               - { label: Überschrift, name: titel, widget: string }
               - { label: Kurstermine, name: kurstermine, widget: string, hint: "z. B. 2. März – 20. April 2027" }
+              - { label: Uhrzeit der Kursabende, name: uhrzeit, widget: string, required: false, hint: "steht im Kästchen «Kurstermine» unter dem Datum; leer lassen = keine Uhrzeit" }
               - { label: Tag der Achtsamkeit (Datum), name: tag, widget: string, hint: "z. B. 10. April 2027" }
               - { label: Ort, name: ort, widget: string }
               - { label: Kosten, name: kosten, widget: string }
