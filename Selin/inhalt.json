@@ -1,20 +1,65 @@
 {
+  "daten": {
+    "titel": "Kursdaten",
+    "kurstermine": "2. März – 20. April 2027",
+    "karte_link": "https://maps.app.goo.gl/EbiFyoYE2J3AHVWLA",
+    "kosten": "CHF 520",
+    "ort": "Wehntalerstrasse 3, 8057 Zürich",
+    "tag_text": "Der Tag der Achtsamkeit gehört zum Kurs: ein ganzer Tag in Stille – gemeinsam schweigen, sitzen, gehen und sich achtsam bewegen.",
+    "tag": "10. April 2027",
+    "gruppe": "4 bis max. 8 Teilnehmende",
+    "beschriftungen": {
+      "kurstermine": "Kurstermine",
+      "tag": "Tag der Achtsamkeit",
+      "ort": "Ort",
+      "gruppe": "Gruppe",
+      "kosten": "Kosten"
+    },
+    "karte_text": "Ort auf der Karte ansehen"
+  },
+  "kontakt": {
+    "titel": "Kontakt",
+    "text": "Haben Sie Fragen? Schreiben Sie mir – ich freue mich auf Ihre Nachricht.",
+    "formular": {
+      "vorname": "Vorname",
+      "nachname": "Nachname",
+      "email": "E-Mail",
+      "telefon": "Telefon (optional)",
+      "nachricht": "Nachricht",
+      "knopf": "Nachricht senden"
+    },
+    "danke_titel": "Vielen Dank für Ihre Nachricht!",
+    "danke_text": "Ich melde mich so bald wie möglich bei Ihnen."
+  },
+  "buchen": {
+    "knopf": "Kurs buchen"
+  },
+  "start": {
+    "titel": "Ankommen im Moment"
+  },
   "seite": {
     "titel": "Selin Stoll – MBSR & Achtsamkeit in Zürich",
     "beschreibung": "MBSR-Kurs «Stressbewältigung durch Achtsamkeit» mit Selin Stoll in Zürich."
   },
-  "kopf": {
-    "untertitel": "Achtsamkeit · MBSR · Zürich",
-    "navigation": [
-      { "text": "Kurs", "ziel": "/#kurs" },
-      { "text": "Daten", "ziel": "/#daten" },
-      { "text": "Kurs buchen", "ziel": "/anmeldung.html" },
-      { "text": "Über mich", "ziel": "/#leitung" },
-      { "text": "Kontakt", "ziel": "/#kontakt" }
+  "leitung": {
+    "titel": "Kursleitung",
+    "name": "Selin Stoll",
+    "rolle": "",
+    "foto": "/bilder/grundlagenwerk-team-portrait-selin-stoll-01-1-dbe6c86c.webp",
+    "foto_alt": "Porträt von Selin Stoll",
+    "wer_titel": "Wer ich bin",
+    "wer_text": [
+      "Achtsamkeit und Meditation begleiten mich seit vielen Jahren. Ich bin ihnen in einer schwierigen Lebensphase begegnet. Anfangs war Meditieren für mich wie ein neues Gehenlernen, langsam, tastend und mit vielen Unsicherheiten. Nach und nach hat mir die Praxis einen neuen Blick auf das Leben eröffnet. Auch in meinem Berufsalltag als Geschäftsleiterin eines kleinen  Sozialunternehmens ist Achtsamkeit für mich eine wichtige Unterstützung. Das heisst nicht, dass dadurch alles leicht oder angenehm geworden ist. Oft geht es zuerst einfach darum, wahrzunehmen, was gerade da ist."
     ]
   },
-  "start": {
-    "titel": "Ankommen im Moment"
+  "danke": {
+    "titel": "Vielen Dank für Ihre Anmeldung!",
+    "text": "Ihre Anmeldung ist angekommen.",
+    "termin_text": "Bitte wählen Sie jetzt einen Termin für das kurze Online-Gespräch.",
+    "termin_knopf": "Termin wählen",
+    "termin_link": "",
+    "ohne_link": "[Link zur Terminbuchung (z. B. Calendly) folgt – bis dahin meldet sich Selin persönlich bei Ihnen.]",
+    "zurueck": "Zurück zur Startseite"
   },
   "kurs": {
     "titel": "Was ist MBSR?",
@@ -39,37 +84,10 @@
     ],
     "hinweis": "Der Kurs ist eine Methode zur Selbsthilfe. Er ersetzt keine medizinische oder psychotherapeutische Behandlung."
   },
-  "daten": {
-    "titel": "Kursdaten",
-    "kurstermine": "2. März – 20. April 2027",
-    "tag": "10. April 2027",
-    "ort": "Wehntalerstrasse 3, 8057 Zürich",
-    "gruppe": "4 bis max. 8 Teilnehmende",
-    "kosten": "CHF 520",
-    "tag_text": "Der Tag der Achtsamkeit gehört zum Kurs: ein ganzer Tag in Stille – gemeinsam schweigen, sitzen, gehen und sich achtsam bewegen.",
-    "karte_text": "Ort auf der Karte ansehen",
-    "karte_link": "https://maps.app.goo.gl/EbiFyoYE2J3AHVWLA",
-    "beschriftungen": {
-      "kurstermine": "Kurstermine",
-      "tag": "Tag der Achtsamkeit",
-      "ort": "Ort",
-      "gruppe": "Gruppe",
-      "kosten": "Kosten"
-    }
-  },
-  "buchen": {
-    "knopf": "Kurs buchen"
-  },
-  "leitung": {
-    "titel": "Kursleitung",
-    "name": "Selin Stoll",
-    "rolle": "[Ausbildung / Qualifikation folgt]",
-    "foto": "",
-    "foto_alt": "Porträt von Selin Stoll",
-    "wer_titel": "Wer ich bin",
-    "wer_text": [
-      "[Persönlicher Text von Selin folgt – wer sie ist, wie sie zur Achtsamkeit gekommen ist und was ihr in der Arbeit mit Gruppen wichtig ist.]"
-    ]
+  "fuss": {
+    "text": "© 2027 Selin Stoll · Zürich",
+    "impressum": "Impressum",
+    "datenschutz": "Datenschutz"
   },
   "anmeldung": {
     "titel": "Kurs buchen",
@@ -78,47 +96,48 @@
       "[Abmelde- und Rückerstattungsbedingungen folgen]"
     ],
     "formular": {
-      "vorname": "Vorname",
-      "nachname": "Nachname",
-      "geburtsdatum": "Geburtsdatum",
-      "telefon": "Telefon",
-      "strasse": "Strasse und Nr.",
-      "plz": "PLZ",
-      "ort": "Ort",
-      "email": "E-Mail",
-      "kontaktweg": "Wie möchten Sie für das Vorgespräch kontaktiert werden?",
-      "kontaktweg_optionen": ["Telefon", "E-Mail", "Videoanruf"],
       "nachricht": "Nachricht (optional)",
       "zustimmung": "Ich bin einverstanden, dass Selin Stoll meine Angaben für die Kursanmeldung verwendet.",
-      "knopf": "Anmeldung senden"
+      "knopf": "Anmeldung senden",
+      "nachname": "Nachname",
+      "kontaktweg_optionen": [
+        "Telefon",
+        "E-Mail",
+        "Videoanruf"
+      ],
+      "vorname": "Vorname",
+      "geburtsdatum": "Geburtsdatum",
+      "ort": "Ort",
+      "strasse": "Strasse und Nr.",
+      "kontaktweg": "Wie möchten Sie für das Vorgespräch kontaktiert werden?",
+      "telefon": "Telefon",
+      "email": "E-Mail",
+      "plz": "PLZ"
     }
   },
-  "danke": {
-    "titel": "Vielen Dank für Ihre Anmeldung!",
-    "text": "Ihre Anmeldung ist angekommen.",
-    "termin_text": "Bitte wählen Sie jetzt einen Termin für das kurze Online-Gespräch.",
-    "termin_knopf": "Termin wählen",
-    "termin_link": "",
-    "ohne_link": "[Link zur Terminbuchung (z. B. Calendly) folgt – bis dahin meldet sich Selin persönlich bei Ihnen.]",
-    "zurueck": "Zurück zur Startseite"
-  },
-  "kontakt": {
-    "titel": "Kontakt",
-    "text": "Haben Sie Fragen? Schreiben Sie mir – ich freue mich auf Ihre Nachricht.",
-    "formular": {
-      "vorname": "Vorname",
-      "nachname": "Nachname",
-      "email": "E-Mail",
-      "telefon": "Telefon (optional)",
-      "nachricht": "Nachricht",
-      "knopf": "Nachricht senden"
-    },
-    "danke_titel": "Vielen Dank für Ihre Nachricht!",
-    "danke_text": "Ich melde mich so bald wie möglich bei Ihnen."
-  },
-  "fuss": {
-    "text": "© 2027 Selin Stoll · Zürich",
-    "impressum": "Impressum",
-    "datenschutz": "Datenschutz"
+  "kopf": {
+    "untertitel": "Achtsamkeit · MBSR · Zürich",
+    "navigation": [
+      {
+        "text": "Kurs",
+        "ziel": "/#kurs"
+      },
+      {
+        "text": "Daten",
+        "ziel": "/#daten"
+      },
+      {
+        "text": "Kurs buchen",
+        "ziel": "/anmeldung.html"
+      },
+      {
+        "text": "Über mich",
+        "ziel": "/#leitung"
+      },
+      {
+        "text": "Kontakt",
+        "ziel": "/#kontakt"
+      }
+    ]
   }
 }
