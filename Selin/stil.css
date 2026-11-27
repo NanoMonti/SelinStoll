@@ -40,6 +40,9 @@ h3 { font-size: 16px; margin: 0 0 8px; color: var(--accent); }
 .zwei { display: grid; grid-template-columns: 1.4fr 1fr; gap: 40px; }
 .seite { background: var(--soft); border-radius: 8px; padding: 22px 24px; align-self: start; }
 .seite ul { padding-left: 1.1em; margin: 0 0 18px; } .seite ul:last-child { margin-bottom: 0; }
+.seite ul:empty { display: none; }
+.seite p { margin: 0; }
+.kacheln { display: grid; gap: 16px; align-self: start; }
 .hinweis { font-size: 14px; color: var(--muted); }
 dl { margin: 0; display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
 dl div { background: var(--card); border: 1px solid var(--line); border-radius: 8px; padding: 14px 16px; }

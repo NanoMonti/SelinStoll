@@ -87,7 +87,7 @@ collections:
                 name: fuer_wen
                 widget: list
                 field: { label: Punkt, name: punkt, widget: string }
-              - { label: Hinweis (klein), name: hinweis, widget: text }
+              - { label: Text in der Kachel «Für wen», name: hinweis, widget: text }
 
           - label: Kursleitung / Über mich
             name: leitung
