@@ -47,7 +47,7 @@ h3 { font-size: 16px; margin: 0 0 8px; color: var(--accent); }
 dl { margin: 0; display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
 dl div { background: var(--card); border: 1px solid var(--line); border-radius: 8px; padding: 14px 16px; }
 dt { font-size: 12px; color: var(--muted); text-transform: uppercase; letter-spacing: .1em; } dd { margin: 2px 0 0; }
-.daten { margin-top: 48px; }
+.daten { margin-top: 23px; }   /* so enden die Kursdaten-Kästchen auf derselben Höhe wie die Kachel «Für wen» */
 .buchen { margin-top: 28px; }
 .btn { display: inline-block; background: var(--accent); color: #fff; text-decoration: none; padding: 11px 22px; border-radius: 6px; border: 0; font: 700 16px var(--sans); cursor: pointer; }
 .btn:hover { background: var(--accent-dunkel); }
@@ -87,5 +87,5 @@ footer a { color: var(--muted); margin-left: 12px; }
   #kurs .zwei { display: flex; flex-direction: column; gap: 0; }
   #kurs .zwei > div:first-child { display: contents; }
   #kurs .kacheln { order: 1; margin-top: 8px; }
-  #kurs .daten { order: 2; }
+  #kurs .daten { order: 2; margin-top: 48px; }
 }
