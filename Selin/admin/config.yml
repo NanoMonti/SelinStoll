@@ -38,8 +38,6 @@ collections:
               - { label: Tag der Achtsamkeit (Datum), name: tag, widget: string, hint: "z. B. 10. April 2027" }
               - { label: Ort, name: ort, widget: string }
               - { label: Kosten, name: kosten, widget: string }
-              - { label: Text des Karten-Links, name: karte_text, widget: string }
-              - { label: Google-Maps-Link, name: karte_link, widget: string }
               - label: Beschriftungen der Kästchen
                 name: beschriftungen
                 widget: object
@@ -62,7 +60,7 @@ collections:
             widget: object
             collapsed: true
             fields:
-              - { label: Grosser Titel (auf dem Bild), name: titel, widget: string }
+              - { label: Grosser Titel (auf dem Bild), name: titel, widget: string, required: false, hint: "Leer lassen = kein grosser Titel auf dem Bild" }
 
           - label: Was ist MBSR?
             name: kurs
