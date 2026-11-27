@@ -19,7 +19,7 @@
   },
   "kontakt": {
     "titel": "Kontakt",
-    "text": "Haben Sie Fragen? Schreiben Sie mir – ich freue mich auf Ihre Nachricht.",
+    "text": "Hast du Fragen – ich freue mich auf deine Nachricht.",
     "formular": {
       "vorname": "Vorname",
       "nachname": "Nachname",
@@ -29,7 +29,7 @@
       "knopf": "Nachricht senden"
     },
     "danke_titel": "Vielen Dank für Ihre Nachricht!",
-    "danke_text": "Ich melde mich so bald wie möglich bei Ihnen."
+    "danke_text": "Ich melde mich so bald wie möglich bei dir."
   },
   "buchen": {
     "knopf": "Kurs buchen"
@@ -53,8 +53,8 @@
     ]
   },
   "danke": {
-    "titel": "Vielen Dank für Ihre Anmeldung!",
-    "text": "Ihre Anmeldung ist angekommen.",
+    "titel": "Vielen Dank für deine Anmeldung! ",
+    "text": "Die Anmeldung ist angekommen. Ich kontaktiere dich in den kommenden Tagen.",
     "termin_text": "Bitte wählen Sie jetzt einen Termin für das kurze Online-Gespräch.",
     "termin_knopf": "Termin wählen",
     "termin_link": "",
@@ -109,14 +109,14 @@
       "geburtsdatum": "Geburtsdatum",
       "ort": "Ort",
       "strasse": "Strasse und Nr.",
-      "kontaktweg": "Wie möchten Sie für das Vorgespräch kontaktiert werden?",
+      "kontaktweg": "Wie möchtest du gerne kontaktiert werden?",
       "telefon": "Telefon",
       "email": "E-Mail",
       "plz": "PLZ"
     }
   },
   "kopf": {
-    "untertitel": "Achtsamkeit · MBSR · Zürich",
+    "untertitel": "MBSR Zürich",
     "navigation": [
       {
         "text": "Kurs",
