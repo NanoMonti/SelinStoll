@@ -83,4 +83,9 @@ footer a { color: var(--muted); margin-left: 12px; }
   .zwei, .leitung, .kontakt, form, dl { grid-template-columns: 1fr; }
   .foto { width: 160px; }
   .top nav { gap: 14px; font-size: 14px; }
+  /* Handy: MBSR-Text → Kacheln → Kursdaten mit «Kurs buchen» (am Computer stehen die Kursdaten links unter dem Text) */
+  #kurs .zwei { display: flex; flex-direction: column; gap: 0; }
+  #kurs .zwei > div:first-child { display: contents; }
+  #kurs .kacheln { order: 1; margin-top: 8px; }
+  #kurs .daten { order: 2; }
 }
