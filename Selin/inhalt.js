@@ -51,6 +51,11 @@
       if (!href && el.hasAttribute('data-optional')) { (el.closest('p') || el).hidden = true; return; }
       el.setAttribute('href', href || '#');
     });
+    document.querySelectorAll('[data-mailto]').forEach(function (el) {
+      var mail = get(data, el.dataset.mailto);
+      if (!mail) { el.hidden = true; return; }
+      el.setAttribute('href', 'mailto:' + mail);
+    });
     // nur anzeigen, solange das genannte Feld leer ist (z. B. Termin-Link fehlt noch)
     document.querySelectorAll('[data-wenn-leer]').forEach(function (el) {
       if (get(data, el.dataset.wennLeer)) el.hidden = true;

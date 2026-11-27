@@ -197,3 +197,5 @@ collections:
               - { label: Text, name: text, widget: string }
               - { label: Impressum (Linktext), name: impressum, widget: string }
               - { label: Datenschutz (Linktext), name: datenschutz, widget: string }
+              - { label: LinkedIn-Link, name: linkedin, widget: string, required: false, hint: "ganze Adresse, z. B. https://www.linkedin.com/in/…; leer lassen = kein Symbol" }
+              - { label: E-Mail-Adresse (Symbol in der Fusszeile), name: email, widget: string, required: false, hint: "leer lassen = kein Symbol" }
