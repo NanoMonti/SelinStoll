@@ -99,7 +99,7 @@ collections:
               - { label: Ausbildung / Qualifikation, name: rolle, widget: string }
               - { label: Foto, name: foto, widget: image, required: false, choose_url: false }
               - { label: Bildbeschreibung (für Screenreader), name: foto_alt, widget: string }
-              - { label: Überschrift «Wer ich bin», name: wer_titel, widget: string }
+              - { label: Überschrift «Wer ich bin», name: wer_titel, widget: string, required: false, hint: "Leer lassen = kein Titel über dem Text" }
               - label: Text «Wer ich bin»
                 name: wer_text
                 widget: list
