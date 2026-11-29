@@ -24,7 +24,7 @@
       "nachricht": "Nachricht",
       "knopf": "Nachricht senden"
     },
-    "danke_titel": "Vielen Dank für Ihre Nachricht!",
+    "danke_titel": "Vielen Dank für deine Nachricht!",
     "danke_text": "Ich melde mich so bald wie möglich bei dir."
   },
   "buchen": {
@@ -49,8 +49,8 @@
     ]
   },
   "danke": {
-    "titel": "Vielen Dank für deine Anmeldung! ",
-    "text": "Die Anmeldung ist angekommen. Ich kontaktiere dich in den kommenden Tagen.",
+    "titel": "Schön, dass du dich angemeldet hast!",
+    "text": "Die Anmeldung ist angekommen. Ich melde mich in den nächsten Tagen bei dir, um ein online Vorgespräch zu vereinbaren.",
     "termin_text": "Bitte wählen Sie jetzt einen Termin für das kurze Online-Gespräch.",
     "termin_knopf": "Termin wählen",
     "termin_link": "",
@@ -84,7 +84,7 @@
   },
   "anmeldung": {
     "titel": "Kurs buchen",
-    "text": "Melden Sie sich hier für den MBSR-Kurs an. Danach vereinbaren wir ein kurzes Online-Gespräch. Erst nach diesem Gespräch ist Ihr Platz bestätigt; die Rechnung erhalten Sie anschliessend per E-Mail.",
+    "text": "Hier kannst du dich für den MBSR-Kurs anmelden. Danach vereinbaren wir ein kurzes Vorgespräch online. Nach unserem Gespräch ist dein Platz fest reserviert, und die Rechnung schicke ich dir per E-Mail zu.",
     "bedingungen": [
       "[Abmelde- und Rückerstattungsbedingungen folgen]"
     ],
@@ -95,8 +95,7 @@
       "nachname": "Nachname",
       "kontaktweg_optionen": [
         "Telefon",
-        "E-Mail",
-        "Videoanruf"
+        "E-Mail"
       ],
       "vorname": "Vorname",
       "geburtsdatum": "Geburtsdatum",
