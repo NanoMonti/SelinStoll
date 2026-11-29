@@ -25,7 +25,10 @@ mark.offen { background: #fff1a8; color: inherit; padding: 0 .2em; border-radius
 .top nav { display: flex; gap: 22px; flex-wrap: wrap; justify-content: flex-end; font-size: 15px; }
 .top nav a { color: var(--text); text-decoration: none; }
 .top nav a:hover { color: var(--accent); }
-.band { position: relative; height: 420px; background: url(bilder/meer-band.jpg) center/cover; display: flex; align-items: flex-end; }
+.band { position: relative; height: 300px; background: url(bilder/meer-band.jpg) center/cover; display: flex; align-items: flex-end; }
+/* Startseite: unten um die frühere Schriftzone gekürzt (vorher 420 px hoch). Der obere Bildteil
+   bleibt wie vorher sichtbar; 37.5vw = Bildhöhe bei voller Breite (Bild 1600 × 600). */
+.band:not(.klein) { background-position: center min(0px, calc((420px - 37.5vw) / 2)); }
 .band::before { content: ""; position: absolute; inset: 0; background: linear-gradient(0deg, rgba(16,52,58,.6), rgba(16,52,58,0) 65%); }
 .band .wrap { position: relative; width: 100%; color: #fff; padding-bottom: 40px; }
 .band p { margin: 0 0 6px; letter-spacing: .16em; text-transform: uppercase; font-size: 12px; }
