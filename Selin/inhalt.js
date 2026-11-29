@@ -69,8 +69,17 @@
       if (src) { el.innerHTML = '<img src="' + esc(src) + '" alt="' + esc(get(data, 'leitung.foto_alt') || '') + '">'; el.classList.add('hat-foto'); }
     });
   }
-  fetch('/inhalt.json', { cache: 'no-store' })
-    .then(function (r) { return r.json(); })
+  // Online kommen die Texte direkt aus GitHub (/inhalt-live.json, Weiterleitung in netlify.toml):
+  // Speichern im Admin braucht so keinen neuen Netlify-Deploy. Klappt das nicht, gilt die
+  // mitveröffentlichte Kopie /inhalt.json (lokal immer diese).
+  var lokal = /^(localhost|127\.0\.0\.1)$/.test(location.hostname);
+  function laden(url) {
+    return fetch(url, { cache: 'no-store' }).then(function (r) {
+      if (!r.ok) throw new Error(url + ': ' + r.status);
+      return r.json();
+    });
+  }
+  (lokal ? laden('/inhalt.json') : laden('/inhalt-live.json').catch(function () { return laden('/inhalt.json'); }))
     .then(fill)
     .catch(function (e) { console.error('inhalt.json konnte nicht geladen werden', e); });
 

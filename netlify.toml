@@ -1,0 +1,15 @@
+# Netlify-Einstellungen für selinstoll.ch (Basis: Repo-Wurzel, veröffentlicht wird der Ordner Selin)
+
+[build]
+  publish = "Selin"
+  # Kein neuer Deploy, wenn sich seit dem letzten Build nur Selin/inhalt.json geändert hat
+  # (Speichern im Admin). Die Seite liest die Texte dann über /inhalt-live.json direkt aus GitHub.
+  # Exit 0 = Build überspringen. Ohne Vergleichs-Commit oder bei einem Git-Fehler wird gebaut.
+  ignore = "test -n \"$CACHED_COMMIT_REF\" && git diff --quiet \"$CACHED_COMMIT_REF\" \"$COMMIT_REF\" -- . ':(exclude)Selin/inhalt.json'"
+
+# Texte live aus dem öffentlichen GitHub-Repo (dort ca. 5 Minuten Cache).
+# Fällt das aus, nimmt inhalt.js die mitveröffentlichte Kopie /inhalt.json.
+[[redirects]]
+  from = "/inhalt-live.json"
+  to = "https://raw.githubusercontent.com/NanoMonti/SelinStoll/main/Selin/inhalt.json"
+  status = 200

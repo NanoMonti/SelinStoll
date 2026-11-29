@@ -1,7 +1,9 @@
 # Admin-Panel (Decap CMS) für selinstoll.ch
 # Selin meldet sich unter /admin/ an und ändert hier alle Texte der Webseite.
-# Jede Änderung wird als Commit im GitHub-Repo gespeichert; Netlify
-# veröffentlicht sie danach automatisch (ca. 1 Minute).
+# Jede Änderung wird als Commit im GitHub-Repo gespeichert. Die Webseite liest
+# die Texte direkt aus GitHub (/inhalt-live.json, siehe netlify.toml): sie
+# erscheinen nach ca. 5 Minuten, ohne neuen Netlify-Deploy. Neue Bilder lösen
+# einen normalen Deploy aus.
 
 backend:
   name: git-gateway
