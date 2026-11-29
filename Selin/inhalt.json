@@ -85,8 +85,10 @@
   },
   "anmeldung": {
     "titel": "Kurs buchen",
-    "text": "Hier kannst du dich für den MBSR-Kurs anmelden. Danach vereinbaren wir ein kurzes Vorgespräch online. Nach unserem Gespräch ist dein Platz fest reserviert, und die Rechnung schicke ich dir per E-Mail zu.",
-    "bedingungen": [],
+    "text": "Hier kannst du dich für den MBSR-Kurs anmelden. Danach vereinbaren wir ein Vorgespräch. Nach unserem Gespräch ist dein Platz fest reserviert, und die Rechnung schicke ich dir per E-Mail zu.",
+    "bedingungen": [
+      "[Abmelde- und Rückerstattungsbedingungen folgen]"
+    ],
     "formular": {
       "nachricht": "Nachricht (optional)",
       "zustimmung": "Ich bin einverstanden, dass Selin Stoll meine Angaben für die Kursanmeldung verwendet.",
