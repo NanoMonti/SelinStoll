@@ -84,6 +84,7 @@ collections:
               - label: Für wen ist der Kurs?
                 name: fuer_wen
                 widget: list
+                required: false
                 field: { label: Punkt, name: punkt, widget: string }
               - { label: Text in der Kachel «Für wen», name: hinweis, widget: text }
 
@@ -113,6 +114,8 @@ collections:
               - label: Bedingungen
                 name: bedingungen
                 widget: list
+                required: false
+                hint: "Leer lassen = keine Bedingungen auf der Seite «Kurs buchen»"
                 field: { label: Bedingung, name: bedingung, widget: text }
               - label: Formular-Beschriftungen
                 name: formular
