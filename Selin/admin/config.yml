@@ -146,10 +146,10 @@ collections:
             fields:
               - { label: Überschrift, name: titel, widget: string }
               - { label: Text, name: text, widget: text }
-              - { label: Text zum Termin, name: termin_text, widget: text }
+              - { label: Text zum Termin, name: termin_text, widget: text, hint: "erscheint nur, wenn unten ein Link zur Terminbuchung eingetragen ist" }
               - { label: Text des Termin-Knopfs, name: termin_knopf, widget: string }
               - { label: Link zur Terminbuchung (z. B. Calendly), name: termin_link, widget: string, required: false, hint: "Leer lassen, solange es keinen Link gibt – dann erscheint der Text darunter." }
-              - { label: Text, solange es keinen Termin-Link gibt, name: ohne_link, widget: text }
+              - { label: Text, solange es keinen Termin-Link gibt, name: ohne_link, widget: text, required: false, hint: "leer lassen = kein Text" }
               - { label: Link «Zurück zur Startseite», name: zurueck, widget: string }
 
           - label: Kontakt (unten) und Danke-Seite

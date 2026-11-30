@@ -60,6 +60,10 @@
     document.querySelectorAll('[data-wenn-leer]').forEach(function (el) {
       if (get(data, el.dataset.wennLeer)) el.hidden = true;
     });
+    // nur anzeigen, wenn das genannte Feld ausgefüllt ist (z. B. Text zum Termin-Knopf)
+    document.querySelectorAll('[data-wenn-voll]').forEach(function (el) {
+      if (!get(data, el.dataset.wennVoll)) el.hidden = true;
+    });
     // Werte für versteckte Formularfelder (z. B. welcher Kurs gebucht wird)
     document.querySelectorAll('[data-val]').forEach(function (el) {
       el.value = get(data, el.dataset.val) || '';
