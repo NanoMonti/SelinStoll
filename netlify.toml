@@ -5,7 +5,9 @@
   # Kein neuer Deploy, wenn sich seit dem letzten Build nur Selin/inhalt.json geändert hat
   # (Speichern im Admin). Die Seite liest die Texte dann über /inhalt-live.json direkt aus GitHub.
   # Exit 0 = Build überspringen. Ohne Vergleichs-Commit oder bei einem Git-Fehler wird gebaut.
-  ignore = "test -n \"$CACHED_COMMIT_REF\" && git diff --quiet \"$CACHED_COMMIT_REF\" \"$COMMIT_REF\" -- . ':(exclude)Selin/inhalt.json'"
+  # Ist der Build-Cache abgelaufen, setzt Netlify CACHED_COMMIT_REF = COMMIT_REF: auch dann bauen,
+  # sonst würde jeder Deploy übersprungen (passiert am 23.12.2026).
+  ignore = "test -n \"$CACHED_COMMIT_REF\" && test \"$CACHED_COMMIT_REF\" != \"$COMMIT_REF\" && git diff --quiet \"$CACHED_COMMIT_REF\" \"$COMMIT_REF\" -- . ':(exclude)Selin/inhalt.json'"
 
 # Texte live aus dem öffentlichen GitHub-Repo (dort ca. 5 Minuten Cache).
 # Fällt das aus, nimmt inhalt.js die mitveröffentlichte Kopie /inhalt.json.
