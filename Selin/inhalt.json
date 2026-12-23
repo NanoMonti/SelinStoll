@@ -3,7 +3,7 @@
     "titel": "Kursdaten",
     "kurstermine": "2. März – 20. April 2027",
     "uhrzeit": "Dienstags jeweils 18:30 bis 21:00",
-    "kosten": "CHF 580 (statt CHF 850, da Zertifizierungskurs)",
+    "kosten": "CHF 480-580 (statt CHF 850, da Zertifizierungskurs)",
     "ort": "Wehntalerstrasse 3, 8057 Zürich",
     "tag": "Samstag, 10. April 2027, 9.30 bis 17.00 Uhr",
     "beschriftungen": {
@@ -85,6 +85,28 @@
     "titel": "Kurs buchen",
     "text": "Hier kannst du dich für den MBSR-Kurs anmelden. Danach vereinbaren wir ein Vorgespräch. Nach unserem Gespräch ist dein Platz fest reserviert, und die Rechnung schicke ich dir per E-Mail zu.",
     "bedingungen": [],
+    "beitrag": {
+      "titel": "Kursbeitrag",
+      "text": "Mir ist wichtig, dass der Kurs nicht am Geld scheitert. Deshalb wählst du selbst, welcher Betrag für dich finanziell tragbar ist.",
+      "stufen": [
+        {
+          "betrag": "CHF 480",
+          "text": "Wenn dein Budget gerade knapp ist, z. B. in Ausbildung, Teilzeit oder mit Familie.",
+          "vorauswahl": false
+        },
+        {
+          "betrag": "CHF 530",
+          "text": "Deckt die Kosten des Kurses.",
+          "vorauswahl": true
+        },
+        {
+          "betrag": "CHF 580",
+          "text": "Wenn du es dir gut leisten kannst und damit tiefere Beiträge für andere ermöglichst.",
+          "vorauswahl": false
+        }
+      ],
+      "hinweis": "Du musst deine Wahl nicht begründen. Ist auch CHF 480 nicht möglich, melde dich gerne bei mir."
+    },
     "formular": {
       "nachricht": "Nachricht (optional)",
       "zustimmung": "Ich bin einverstanden, dass Selin Stoll meine Angaben für die Kursanmeldung verwendet.",

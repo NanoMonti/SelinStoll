@@ -45,6 +45,13 @@
         return '<option>' + esc(o) + '</option>';
       }).join('');
     });
+    // Kursbeitrag zur Auswahl (Kurs buchen)
+    document.querySelectorAll('[data-stufen]').forEach(function (el) {
+      el.innerHTML = (get(data, el.dataset.stufen) || []).map(function (s) {
+        return '<label class="stufe"><input type="radio" name="kursbeitrag" value="' + esc(s.betrag) + '" required' + (s.vorauswahl ? ' checked' : '') + '>' +
+          '<span><strong>' + mark(s.betrag) + '</strong>' + (s.text ? '<br>' + mark(s.text) : '') + '</span></label>';
+      }).join('');
+    });
     document.querySelectorAll('[data-href]').forEach(function (el) {
       var href = get(data, el.dataset.href);
       // data-optional: Knopf ausblenden, solange kein Link eingetragen ist
@@ -62,7 +69,8 @@
     });
     // nur anzeigen, wenn das genannte Feld ausgefüllt ist (z. B. Text zum Termin-Knopf)
     document.querySelectorAll('[data-wenn-voll]').forEach(function (el) {
-      if (!get(data, el.dataset.wennVoll)) el.hidden = true;
+      var v = get(data, el.dataset.wennVoll);
+      if (!v || v.length === 0) { el.hidden = true; if ('disabled' in el) el.disabled = true; }
     });
     // Werte für versteckte Formularfelder (z. B. welcher Kurs gebucht wird)
     document.querySelectorAll('[data-val]').forEach(function (el) {

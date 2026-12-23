@@ -71,6 +71,17 @@ input:focus, select:focus, textarea:focus { outline: 2px solid var(--accent); ou
 label.check { display: flex; gap: 10px; align-items: flex-start; color: var(--text); font-size: 14px; }
 label.check input { width: auto; margin-top: 5px; }
 form .btn { justify-self: start; }
+/* Kursbeitrag zur Auswahl (Kurs buchen) */
+.beitrag { grid-column: 1 / -1; min-width: 0; border: 0; margin: 8px 0 4px; padding: 0; font-size: 14px; line-height: 1.55; color: var(--muted); }
+.beitrag[hidden] { display: none; }
+.beitrag legend { padding: 0; font-weight: 700; color: var(--text); }
+.beitrag p { margin: 4px 0 10px; }
+.beitrag .stufen { display: grid; gap: 10px; }
+.beitrag .stufen + p { margin: 10px 0 0; }
+.stufe { display: flex; gap: 10px; align-items: flex-start; padding: 12px 16px; border: 1px solid var(--line); border-radius: 6px; font-size: 14px; cursor: pointer; }
+.stufe input { flex: none; width: 16px; height: 16px; margin: 3px 0 0; padding: 0; accent-color: var(--accent); }
+.stufe strong { font-size: 15px; color: var(--text); }
+.stufe:has(input:checked) { background: var(--soft); border-color: var(--accent); box-shadow: inset 0 0 0 1px var(--accent); }
 .kontakt { display: grid; grid-template-columns: 1fr 1.4fr; gap: 40px; }
 .kontakt form { margin-top: 0; }
 

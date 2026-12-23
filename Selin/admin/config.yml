@@ -40,7 +40,7 @@ collections:
               - { label: Uhrzeit der Kursabende, name: uhrzeit, widget: string, required: false, hint: "steht im Kästchen «Kurstermine» unter dem Datum; leer lassen = keine Uhrzeit" }
               - { label: Tag der Achtsamkeit (Datum), name: tag, widget: string, hint: "z. B. 10. April 2027" }
               - { label: Ort, name: ort, widget: string }
-              - { label: Kosten, name: kosten, widget: string }
+              - { label: Kosten, name: kosten, widget: string, hint: "Kästchen auf der Startseite. Die Beträge zur Auswahl stehen unter «Seite «Kurs buchen»» → «Kursbeitrag zur Auswahl»" }
               - label: Beschriftungen der Kästchen
                 name: beschriftungen
                 widget: object
@@ -117,6 +117,23 @@ collections:
                 required: false
                 hint: "Leer lassen = keine Bedingungen auf der Seite «Kurs buchen»"
                 field: { label: Bedingung, name: bedingung, widget: text }
+              - label: Kursbeitrag zur Auswahl
+                name: beitrag
+                widget: object
+                collapsed: true
+                fields:
+                  - { label: Überschrift, name: titel, widget: string }
+                  - { label: Text darüber, name: text, widget: text, required: false }
+                  - label: Beträge
+                    name: stufen
+                    widget: list
+                    required: false
+                    hint: "Leer lassen = keine Auswahl im Formular"
+                    fields:
+                      - { label: Betrag, name: betrag, widget: string, hint: "z. B. CHF 530" }
+                      - { label: Beschreibung, name: text, widget: string, required: false }
+                      - { label: Vorausgewählt, name: vorauswahl, widget: boolean, required: false, default: false, hint: "nur bei einem Betrag einschalten" }
+                  - { label: Text darunter, name: hinweis, widget: text, required: false }
               - label: Formular-Beschriftungen
                 name: formular
                 widget: object
